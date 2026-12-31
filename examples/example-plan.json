@@ -1,0 +1,248 @@
+{
+  "title": "在這個小鎮，說沒事頭上多石頭",
+  "target_seconds": 40,
+  "town": "石頭鎮",
+  "narrator_role": "新搬來的記錄員",
+  "premise": {
+    "trigger": "說出「沒事」",
+    "meter": "頭上石頭數量",
+    "conflict": "鎮民想藏情緒，石頭卻暴露一切",
+    "sign": "石頭 0 顆"
+  },
+  "packaging": {
+    "promise_keyword": "石頭",
+    "first_frame_text": "說沒事=多石頭"
+  },
+  "lines": [
+    {
+      "role": "narrator",
+      "text": "在這個小鎮，說沒事頭上就多一顆石頭",
+      "beat": "rule"
+    },
+    {
+      "role": "narrator",
+      "text": "小石頭還好，大石頭會壓彎脖子",
+      "beat": "scale"
+    },
+    {
+      "role": "narrator",
+      "text": "只有我說沒事，石頭會自己掉下來",
+      "beat": "exception"
+    },
+    {
+      "role": "narrator",
+      "text": "阿嬤說沒事，頭上多了三顆石頭",
+      "beat": "rollcall",
+      "who": "阿嬤"
+    },
+    {
+      "role": "narrator",
+      "text": "老闆說沒事，石頭壓壞了招牌",
+      "beat": "rollcall",
+      "who": "老闆"
+    },
+    {
+      "role": "narrator",
+      "text": "小孩說沒事，石頭滾進了水溝",
+      "beat": "rollcall",
+      "who": "小孩"
+    },
+    {
+      "role": "narrator",
+      "text": "阿嬤的石頭越疊越高，走路都歪了",
+      "beat": "complication",
+      "who": "阿嬤"
+    },
+    {
+      "role": "narrator",
+      "text": "老闆的石頭擋住門，客人進不來",
+      "beat": "complication",
+      "who": "老闆"
+    },
+    {
+      "role": "narrator",
+      "text": "小孩追著石頭跑，鞋子都掉了",
+      "beat": "complication",
+      "who": "小孩"
+    },
+    {
+      "role": "narrator",
+      "text": "大家開始學我，把沒事吞回去",
+      "beat": "scale"
+    },
+    {
+      "role": "narrator",
+      "text": "可是鎮長說沒事，整座山都震了一下",
+      "beat": "twist"
+    },
+    {
+      "role": "narrator",
+      "text": "今天，我又說了沒事",
+      "beat": "final"
+    }
+  ],
+  "shots": [
+    {
+      "setting": "室內 走廊",
+      "action": "第1個動作",
+      "face": "calm",
+      "camera": "track",
+      "sfx": "pop",
+      "seconds": 2.0,
+      "cost": "頭上石頭增加"
+    },
+    {
+      "setting": "室外 街道",
+      "action": "第2個動作",
+      "face": "surprised",
+      "camera": "push",
+      "sfx": "ding",
+      "seconds": 2.0,
+      "cost": ""
+    },
+    {
+      "setting": "室內 商店",
+      "action": "第3個動作",
+      "face": "calm",
+      "camera": "static",
+      "sfx": "whoosh",
+      "seconds": 2.0,
+      "cost": "頭上石頭增加"
+    },
+    {
+      "setting": "室外 廣場",
+      "action": "第4個動作",
+      "face": "surprised",
+      "camera": "orbit",
+      "sfx": "typing",
+      "seconds": 2.0,
+      "cost": ""
+    },
+    {
+      "setting": "室內 走廊",
+      "action": "第5個動作",
+      "face": "calm",
+      "camera": "track",
+      "sfx": "pop",
+      "seconds": 2.0,
+      "cost": "頭上石頭增加"
+    },
+    {
+      "setting": "室外 街道",
+      "action": "第6個動作",
+      "face": "surprised",
+      "camera": "push",
+      "sfx": "ding",
+      "seconds": 2.0,
+      "cost": ""
+    },
+    {
+      "setting": "室內 商店",
+      "action": "第7個動作",
+      "face": "calm",
+      "camera": "static",
+      "sfx": "whoosh",
+      "seconds": 2.0,
+      "cost": "頭上石頭增加"
+    },
+    {
+      "setting": "室外 廣場",
+      "action": "第8個動作",
+      "face": "surprised",
+      "camera": "orbit",
+      "sfx": "typing",
+      "seconds": 2.0,
+      "cost": ""
+    },
+    {
+      "setting": "室內 走廊",
+      "action": "第9個動作",
+      "face": "calm",
+      "camera": "track",
+      "sfx": "pop",
+      "seconds": 2.0,
+      "cost": "頭上石頭增加"
+    },
+    {
+      "setting": "室外 街道",
+      "action": "第10個動作",
+      "face": "surprised",
+      "camera": "push",
+      "sfx": "ding",
+      "seconds": 2.0,
+      "cost": ""
+    },
+    {
+      "setting": "室內 商店",
+      "action": "第11個動作",
+      "face": "calm",
+      "camera": "static",
+      "sfx": "whoosh",
+      "seconds": 2.0,
+      "cost": "頭上石頭增加"
+    },
+    {
+      "setting": "室外 廣場",
+      "action": "第12個動作",
+      "face": "surprised",
+      "camera": "orbit",
+      "sfx": "typing",
+      "seconds": 2.0,
+      "cost": ""
+    },
+    {
+      "setting": "室內 走廊",
+      "action": "第13個動作",
+      "face": "calm",
+      "camera": "track",
+      "sfx": "pop",
+      "seconds": 2.0,
+      "cost": "頭上石頭增加"
+    },
+    {
+      "setting": "室外 街道",
+      "action": "第14個動作",
+      "face": "surprised",
+      "camera": "push",
+      "sfx": "ding",
+      "seconds": 2.0,
+      "cost": ""
+    },
+    {
+      "setting": "室內 商店",
+      "action": "第15個動作",
+      "face": "calm",
+      "camera": "static",
+      "sfx": "whoosh",
+      "seconds": 2.0,
+      "cost": "頭上石頭增加"
+    },
+    {
+      "setting": "室外 廣場",
+      "action": "第16個動作",
+      "face": "surprised",
+      "camera": "orbit",
+      "sfx": "typing",
+      "seconds": 2.0,
+      "cost": ""
+    },
+    {
+      "setting": "室內 走廊",
+      "action": "第17個動作",
+      "face": "calm",
+      "camera": "track",
+      "sfx": "pop",
+      "seconds": 2.0,
+      "cost": "頭上石頭增加"
+    },
+    {
+      "setting": "室內 走廊",
+      "action": "第18個動作",
+      "face": "surprised",
+      "camera": "push",
+      "sfx": "ding",
+      "seconds": 2.0,
+      "cost": ""
+    }
+  ]
+}
